@@ -1,0 +1,14 @@
+{
+    "model": "Random Forest",
+    "test_row_index": 4635,
+    "actual_class": 0,
+    "actual_class_name": "Benign",
+    "predicted_class": 0,
+    "predicted_class_name": "Benign",
+    "prediction_score": 0.925739332108133,
+    "correct_prediction": true,
+    "local_prediction": 0.16758478304309832,
+    "local_fidelity": 0.3150590333275153,
+    "num_samples": 5000,
+    "num_features": 10
+}

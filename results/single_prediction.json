@@ -1,0 +1,18 @@
+{
+    "model": "Random Forest",
+    "predicted_class": 0,
+    "class_name": "Benign",
+    "prediction_score": 0.925739332108133,
+    "prediction_time_ms": 142.94439999503084,
+    "class_probabilities": {
+        "Benign": 0.925739332108133,
+        "Brute Force": 0.008888888888888889,
+        "DDoS": 0.0,
+        "DoS": 0.0,
+        "Mirai": 0.0,
+        "Recon": 0.05375082025158475,
+        "Spoofing": 0.0022876254180602008,
+        "Web": 0.009333333333333334
+    },
+    "actual_class": 0
+}

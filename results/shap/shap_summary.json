@@ -1,0 +1,10 @@
+{
+    "model": "Random Forest",
+    "sample_size": 200,
+    "predicted_class": 0,
+    "predicted_class_name": "Benign",
+    "prediction_score": 0.925739332108133,
+    "base_value": 0.12502439359582215,
+    "reconstructed_output": 0.9257393321081319,
+    "top_global_feature": "IAT"
+}

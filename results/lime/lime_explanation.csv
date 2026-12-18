@@ -1,0 +1,11 @@
+Feature_Rule,LIME_Weight,Contribution
+rst_count > 192.25,0.05435325019809054,Supports prediction
+urg_count > 36.00,0.025665691090267242,Supports prediction
+Header_Length > 311975.05,0.02242905558883013,Supports prediction
+IAT > 166421256.00,-0.02147852227277136,Opposes prediction
+Variance > 0.92,0.015565944021049478,Supports prediction
+1.65 < flow_duration <= 23.39,0.011860471614253562,Supports prediction
+0.00 < HTTPS <= 1.00,0.010650933793345458,Supports prediction
+syn_count > 0.90,-0.008599486164580806,Opposes prediction
+9.50 < Number <= 13.50,0.007676500508983397,Supports prediction
+Max > 646.00,0.007601334188423257,Supports prediction
